@@ -1,0 +1,61 @@
+{
+  "effective_publication": {
+    "id": "effective_publication",
+    "name": "Effective Publication Check",
+    "primary_articles": [
+      "Art. 29",
+      "Art. 30",
+      "Art. 31",
+      "Art. 34"
+    ],
+    "field_count": 11
+  },
+  "valid_publication": {
+    "id": "valid_publication",
+    "name": "Valid Publication Check (new taxon, genus or below)",
+    "primary_articles": [
+      "Art. 32",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 40"
+    ],
+    "field_count": 12
+  },
+  "new_combination": {
+    "id": "new_combination",
+    "name": "New Combination / Replacement Name (comb. nov.)",
+    "primary_articles": [
+      "Art. 7",
+      "Art. 41"
+    ],
+    "field_count": 9
+  },
+  "subordinate_name": {
+    "id": "subordinate_name",
+    "name": "Subordinate Name (below genus)",
+    "primary_articles": [
+      "Art. 35"
+    ],
+    "field_count": 7
+  },
+  "fungal_name": {
+    "id": "fungal_name",
+    "name": "Fungal Name (post-2013 registration)",
+    "primary_articles": [
+      "Art. F.5",
+      "Art. 40"
+    ],
+    "field_count": 9
+  },
+  "author_citation": {
+    "id": "author_citation",
+    "name": "Author Citation Check",
+    "primary_articles": [
+      "Art. 46",
+      "Art. 50"
+    ],
+    "field_count": 11
+  }
+}

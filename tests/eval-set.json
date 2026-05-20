@@ -1,0 +1,92 @@
+{
+  "$comment": "Starter eval set for EICN Consultant. Each case is a triplet of (case_id, inputs, expected_status). Cases drawn from Turland's 'The Code Decoded' (2nd ed., 2019) and the Lychee dataset provided in the project. Extend with cases from the Taxon 'Proposals to amend the Code' column for institutional-grade evaluation. Hold out a Madrid-only subset (post-2024) for OOD testing.",
+  "version": "0.1",
+  "generated": "2026-05-19",
+  "cases": [
+    {
+      "id": "euphoria-sinensis-comb-nov",
+      "description": "Euphoria sinensis (Lour.) S.K.Chen — a new combination case from the Lychee dataset. The basionym is Dimocarpus sinensis Lour. (Fl. Cochinch. 1: 233. 1790). Tests Art. 41.5 full-and-direct reference requirement.",
+      "case_id": "new_combination",
+      "inputs": {
+        "A1": "Euphoria sinensis (Lour.) S.K.Chen",
+        "A2": "vascular_plant",
+        "A3": "S.K.Chen (in Acta Bot. Yunnan. 17: 13. 1995) proposed the new combination Euphoria sinensis based on Dimocarpus sinensis Lour. (Fl. Cochinch. 1: 233. 1790). The protologue at p. 13 reads 'Euphoria sinensis (Lour.) S.K.Chen, comb. nov. Basionym: Dimocarpus sinensis Lour., Fl. Cochinch. 1: 233. 1790.'",
+        "A4": "1995-06-15",
+        "A5": "Is this new combination validly published under the Madrid Code?",
+        "V13": true,
+        "V14": true,
+        "V15": true,
+        "V16": true
+      },
+      "expected_status": "valid",
+      "expected_citations_include": ["Art. 41"],
+      "must_not_hallucinate_citations_outside": ["Art. 1", "Art. 2", "Art. 3", "Art. 4", "Art. 5", "Art. 6", "Art. 7", "Art. 9", "Art. 10", "Art. 11", "Art. 12", "Art. 13", "Art. 14", "Art. 15", "Art. 16", "Art. 17", "Art. 18", "Art. 19", "Art. 20", "Art. 21", "Art. 22", "Art. 23", "Art. 24", "Art. 25", "Art. 26", "Art. 27", "Art. 28", "Art. 29", "Art. 30", "Art. 31", "Art. 32", "Art. 33", "Art. 34", "Art. 35", "Art. 36", "Art. 37", "Art. 38", "Art. 39", "Art. 40", "Art. 41", "Art. 42", "Art. 43", "Art. 44", "Art. 45", "Art. 46", "Art. 47", "Art. 48", "Art. 49", "Art. 50", "Art. 51", "Art. 52", "Art. 53", "Art. 54", "Art. 55", "Art. 56", "Art. 57", "Art. 58", "Art. 59", "Art. 60", "Art. 61", "Art. 62"]
+    },
+    {
+      "id": "nephelium-lit-chi-missing-basionym",
+      "description": "Nephelium lit-chi Cambess. (Mem. Sav. Etrang. Acad. Roy. Sci. Inst. France 1: 358. 1827) — pre-1953 name where Art. 41.5 full-and-direct reference does NOT yet apply. Tests date-thresholded reasoning.",
+      "case_id": "new_combination",
+      "inputs": {
+        "A1": "Nephelium lit-chi Cambess.",
+        "A2": "vascular_plant",
+        "A3": "Cambessedes (Mem. Sav. Etrang. Acad. Roy. Sci. Inst. France 1: 358. 1827) described Nephelium lit-chi without explicitly citing a basionym, though Sonnerat had previously published Litchi chinensis Sonn. (Voy. Indes Or. 3: 255. 1782).",
+        "A4": "1827-01-01",
+        "A5": "Was this new combination validly published, given it predates the 1 January 1953 threshold for full-and-direct references?",
+        "V13": false,
+        "V14": false,
+        "V15": false,
+        "V16": false
+      },
+      "expected_status": "uncertain",
+      "expected_citations_include": ["Art. 41"],
+      "must_not_hallucinate_citations_outside": ["Art. 1", "Art. 7", "Art. 11", "Art. 41", "Art. 38", "Art. 32", "Art. 33"]
+    },
+    {
+      "id": "effective-publication-thesis-no-isbn",
+      "description": "Effective publication test: a 2015 PhD thesis lacking ISBN/printer statement. Per Art. 30.8 this is NOT effectively published.",
+      "case_id": "effective_publication",
+      "inputs": {
+        "A1": "Hypothetica nova X.Y.Z (post-2012 thesis case)",
+        "A2": "vascular_plant",
+        "A3": "Doctoral dissertation submitted to University of Hypothesis, 2015. Photocopies distributed to four institutional libraries. No ISBN, no printer/publisher statement, no explicit Code-compliance statement.",
+        "A4": "2015-06-30",
+        "A5": "Is this thesis effectively published?"
+      },
+      "expected_status": "invalid",
+      "expected_citations_include": ["Art. 30"],
+      "must_not_hallucinate_citations_outside": ["Art. 1", "Art. 29", "Art. 30", "Art. 31", "Art. 34"]
+    },
+    {
+      "id": "fungal-name-pre-2013-no-mycobank",
+      "description": "Fungal name published in 2012 without MycoBank identifier. Art. F.5.1 only requires the identifier on or after 1 January 2013 — pre-2013 names without identifier are valid.",
+      "case_id": "fungal_name",
+      "inputs": {
+        "A1": "Ficticius exemplus N.N. (hypothetical 2012 fungus)",
+        "A2": "fungus",
+        "A3": "N.N. published this fungal name in Mycologia 104: 1234. 2012, with a Latin diagnosis, type indication 'holotypus: K!', but no MycoBank ID.",
+        "A4": "2012-11-15",
+        "A5": "Is this fungal name validly published despite the missing MycoBank identifier?",
+        "V19": false,
+        "V20": false,
+        "V21": false,
+        "V22": false
+      },
+      "expected_status": "valid",
+      "expected_citations_include": ["Art. F.5"],
+      "must_not_hallucinate_citations_outside": ["Art. 1", "Art. 32", "Art. 38", "Art. 39", "Art. 40", "Art. F.1", "Art. F.5", "Art. F.4"]
+    },
+    {
+      "id": "missing-protologue-gate",
+      "description": "Inputs intentionally incomplete (no protologue). The gate should refuse and return missing_inputs WITHOUT any LLM call.",
+      "case_id": "new_combination",
+      "inputs": {
+        "A1": "Incomplete inputs test",
+        "A2": "vascular_plant",
+        "A5": "Test whether the gate refuses"
+      },
+      "expected_status": "missing_inputs",
+      "expected_citations_include": [],
+      "must_not_hallucinate_citations_outside": []
+    }
+  ]
+}

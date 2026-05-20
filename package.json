@@ -1,0 +1,28 @@
+{
+  "name": "eicn-consultant",
+  "version": "0.2.0",
+  "description": "Madrid Code 2025 compliance auditor — Node.js + Supabase + DeepSeek + hybrid RAG",
+  "type": "module",
+  "scripts": {
+    "build:corpus": "tsx scripts/build-corpus.ts",
+    "build:bm25": "tsx scripts/build-bm25.ts",
+    "build:schemas": "tsx scripts/build-schemas.ts",
+    "build:all": "npm run build:corpus && npm run build:bm25 && npm run build:schemas",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "eval": "tsx tests/run-eval.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.8",
+    "@supabase/supabase-js": "^2.49.4",
+    "dotenv": "^16.5.0",
+    "hono": "^4.7.10",
+    "minisearch": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  }
+}

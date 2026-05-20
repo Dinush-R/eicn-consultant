@@ -1,0 +1,114 @@
+{
+  "title": "Effective Publication Check",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "A1": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full name including author string and any infraspecific rank.",
+      "title": "Exact name in question"
+    },
+    "A2": {
+      "type": "string",
+      "enum": [
+        "alga",
+        "fungus",
+        "vascular_plant",
+        "bryophyte",
+        "fossil",
+        "hybrid",
+        "cultivated_organism"
+      ],
+      "description": "alga / fungus / vascular plant / bryophyte / fossil / hybrid / cultivated organism",
+      "title": "Taxonomic group"
+    },
+    "A3": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full bibliographic citation AND the actual text/image of the publication where the name first appeared.",
+      "title": "Protologue text"
+    },
+    "A4": {
+      "type": "string",
+      "format": "date",
+      "description": "Day-month-year if available; YYYY-MM-DD format.",
+      "title": "Effective publication date"
+    },
+    "A5": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What is being asked: valid? legitimate? correct name? typification?",
+      "title": "Specific question"
+    },
+    "1.1.1": {
+      "type": "string",
+      "enum": [
+        "printed paper",
+        "online pdf",
+        "online html",
+        "microfilm",
+        "cd_dvd",
+        "handwritten",
+        "exsiccatum_label",
+        "other"
+      ],
+      "description": "Medium of distribution — printed paper, online PDF, online HTML, microfilm, CD/DVD, handwritten, exsiccatum label, etc.",
+      "title": "Medium of distribution"
+    },
+    "1.1.2": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of distribution — day, month, year if obtainable",
+      "title": "Date of distribution"
+    },
+    "1.1.3": {
+      "type": "string",
+      "enum": [
+        "public",
+        "scientific_institutions_with_libraries",
+        "private",
+        "unknown"
+      ],
+      "description": "Recipient class — was it distributed to the public, scientific institutions with libraries, or only privately?",
+      "title": "Recipient class"
+    },
+    "1.1.4": {
+      "type": "string",
+      "minLength": 1,
+      "description": "For online material: does the publication carry a valid ISSN or ISBN?",
+      "title": "For online material"
+    },
+    "1.1.5": {
+      "type": "string",
+      "minLength": 1,
+      "description": "For online material: is the file in PDF format?",
+      "title": "For online material"
+    },
+    "1.1.6": {
+      "type": "boolean",
+      "description": "Whether the work is on the Suppressed Works list (App. I)",
+      "title": "Whether the work is on the Suppressed Works list (App. I)"
+    }
+  },
+  "required": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "1.1.1",
+    "1.1.2",
+    "1.1.3",
+    "1.1.4",
+    "1.1.5",
+    "1.1.6"
+  ],
+  "x-eicn-case-id": "effective_publication",
+  "x-eicn-primary-articles": [
+    "Art. 29",
+    "Art. 30",
+    "Art. 31",
+    "Art. 34"
+  ]
+}

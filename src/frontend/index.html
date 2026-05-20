@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EICN Consultant — Madrid Code 2025 Auditor</title>
+  <style>
+    :root {
+      --fg: #1a1a1a;
+      --muted: #6a6a6a;
+      --bg: #fafaf7;
+      --panel: #ffffff;
+      --border: #e3e1d8;
+      --accent: #2e5f3e;
+      --accent-soft: #e8f0ea;
+      --ok: #2e5f3e;
+      --warn: #b8860b;
+      --err: #8b2e2e;
+      --code-bg: #f3f1e9;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      line-height: 1.5; font-size: 15px;
+    }
+    header {
+      background: var(--accent); color: #fff;
+      padding: 1rem 1.5rem;
+      border-bottom: 4px solid #1d3d27;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; letter-spacing: -.01em; }
+    header .sub { font-size: .85rem; opacity: .85; margin-top: .15rem; }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 1.5rem;
+    }
+    @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+    }
+    .panel h2 {
+      margin: 0 0 .75rem 0;
+      font-size: 1rem;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: .5rem;
+    }
+    .panel h3 {
+      margin: 1.25rem 0 .5rem;
+      font-size: .95rem;
+      color: var(--accent);
+    }
+
+    label { display: block; margin: .75rem 0 .25rem; font-weight: 500; font-size: .85rem; }
+    label .id { color: var(--muted); font-weight: 400; font-size: .8rem; margin-right: .35rem; }
+    .desc { font-size: .8rem; color: var(--muted); margin: -.1rem 0 .3rem; }
+    input[type="text"], input[type="date"], textarea, select {
+      width: 100%; padding: .5rem .6rem;
+      border: 1px solid var(--border); border-radius: 4px;
+      font: inherit; background: #fff;
+    }
+    textarea { min-height: 90px; resize: vertical; }
+    input[type="checkbox"] { transform: scale(1.1); margin-right: .4rem; vertical-align: middle; }
+    .row-bool { font-size: .9rem; }
+
+    button {
+      background: var(--accent); color: #fff;
+      border: 0; border-radius: 4px;
+      padding: .6rem 1rem; font: inherit; font-weight: 500;
+      cursor: pointer;
+      transition: background .15s;
+    }
+    button:hover { background: #234a30; }
+    button:disabled { background: #aaa; cursor: not-allowed; }
+
+    .telemetry {
+      background: var(--code-bg);
+      border-radius: 4px;
+      padding: .6rem .75rem;
+      font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-size: .8rem;
+      max-height: 200px; overflow-y: auto;
+      margin-bottom: 1rem;
+      white-space: pre-wrap;
+    }
+
+    .verdict-badge {
+      display: inline-block; padding: .2rem .55rem;
+      border-radius: 4px; font-size: .8rem;
+      font-weight: 600; letter-spacing: .03em; text-transform: uppercase;
+    }
+    .verdict-badge.valid { background: var(--accent-soft); color: var(--ok); }
+    .verdict-badge.invalid { background: #f8e2e2; color: var(--err); }
+    .verdict-badge.uncertain { background: #fcf2da; color: var(--warn); }
+    .verdict-badge.missing_inputs { background: #fcf2da; color: var(--warn); }
+
+    .verdict-summary {
+      font-size: 1.05rem; margin: .75rem 0 1rem;
+      padding: .75rem; background: var(--accent-soft);
+      border-left: 3px solid var(--accent); border-radius: 0 4px 4px 0;
+    }
+
+    .trace-node {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: .6rem .75rem;
+      margin-bottom: .5rem;
+      background: #fdfcf8;
+    }
+    .trace-node .head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-weight: 500;
+    }
+    .trace-node .node-id { font-family: ui-monospace, monospace; font-size: .85rem; color: var(--muted); }
+    .trace-node .reason { margin: .4rem 0; font-size: .9rem; }
+    .trace-node .cites { font-size: .8rem; color: var(--muted); }
+    .trace-node .cites code {
+      background: var(--code-bg); padding: 1px 5px; border-radius: 3px;
+      font-family: ui-monospace, monospace;
+    }
+    .status-pill {
+      font-size: .75rem; padding: .1rem .4rem; border-radius: 3px;
+      letter-spacing: .03em; text-transform: uppercase; font-weight: 600;
+    }
+    .status-passed { background: var(--accent-soft); color: var(--ok); }
+    .status-failed { background: #f8e2e2; color: var(--err); }
+    .status-abstained, .status-skipped { background: #f0f0e8; color: var(--muted); }
+
+    .retrieval-item {
+      border-left: 2px solid var(--border);
+      padding: .35rem .7rem;
+      margin: .4rem 0;
+      font-size: .85rem;
+    }
+    .retrieval-item .id { font-family: ui-monospace, monospace; color: var(--accent); font-weight: 500; }
+    .retrieval-item .score { color: var(--muted); font-size: .75rem; margin-left: .35rem; }
+
+    .corrob-item {
+      padding: .4rem .6rem; border: 1px solid var(--border);
+      border-radius: 4px; margin: .35rem 0;
+      font-size: .85rem; background: #fdfcf8;
+    }
+    .flag { background: #fcf2da; border-color: var(--warn); }
+    .flag::before { content: "⚠ "; color: var(--warn); }
+
+    details summary { cursor: pointer; padding: .35rem 0; color: var(--muted); font-size: .85rem; }
+    details[open] summary { margin-bottom: .4rem; }
+
+    .hashes {
+      font-family: ui-monospace, monospace; font-size: .7rem;
+      color: var(--muted);
+      word-break: break-all;
+      padding-top: .5rem;
+      border-top: 1px dashed var(--border);
+      margin-top: 1rem;
+    }
+    .hashes .row { margin: .1rem 0; }
+
+    .chat-box { margin-top: 1rem; }
+    .chat-msg {
+      padding: .5rem .7rem; margin: .3rem 0;
+      border-radius: 4px;
+      font-size: .9rem;
+    }
+    .chat-q { background: var(--code-bg); }
+    .chat-a { background: #fff; border: 1px solid var(--border); }
+    .empty {
+      color: var(--muted); font-style: italic;
+      padding: 2rem 1rem; text-align: center;
+    }
+    .errmsg { background: #f8e2e2; color: var(--err); padding: .6rem; border-radius: 4px; margin: .5rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EICN Consultant</h1>
+    <div class="sub">Madrid Code 2025 (Regnum Vegetabile 162) — institutional-grade nomenclatural compliance auditor</div>
+  </header>
+
+  <main>
+    <!-- LEFT: input panel -->
+    <section class="panel" id="form-panel">
+      <h2>1. Case & Inputs</h2>
+
+      <label for="case-select">Case type</label>
+      <select id="case-select">
+        <option value="">— select a case type —</option>
+      </select>
+
+      <div id="dynamic-form"></div>
+
+      <button id="submit-btn" style="margin-top: 1.25rem; width: 100%;" disabled>Analyze</button>
+    </section>
+
+    <!-- RIGHT: results -->
+    <section>
+      <div class="panel" id="results-panel">
+        <h2>2. Verdict & Trace</h2>
+        <div id="telemetry" class="telemetry" style="display:none"></div>
+        <div id="results" class="empty">Select a case type and submit inputs to begin.</div>
+      </div>
+
+      <div class="panel" id="chat-panel" style="margin-top: 1rem; display: none;">
+        <h2>3. Follow-up questions</h2>
+        <div id="chat-history"></div>
+        <div class="chat-box">
+          <textarea id="chat-input" placeholder="Ask a follow-up about the verdict (limited to the original retrieved Articles)..."></textarea>
+          <button id="chat-send" style="margin-top: .5rem;">Send</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

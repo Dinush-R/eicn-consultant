@@ -1,0 +1,68 @@
+{
+  "title": "Subordinate Name (below genus)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "A1": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full name including author string and any infraspecific rank.",
+      "title": "Exact name in question"
+    },
+    "A2": {
+      "type": "string",
+      "enum": [
+        "alga",
+        "fungus",
+        "vascular_plant",
+        "bryophyte",
+        "fossil",
+        "hybrid",
+        "cultivated_organism"
+      ],
+      "description": "alga / fungus / vascular plant / bryophyte / fossil / hybrid / cultivated organism",
+      "title": "Taxonomic group"
+    },
+    "A3": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full bibliographic citation AND the actual text/image of the publication where the name first appeared.",
+      "title": "Protologue text"
+    },
+    "A4": {
+      "type": "string",
+      "format": "date",
+      "description": "Day-month-year if available; YYYY-MM-DD format.",
+      "title": "Effective publication date"
+    },
+    "A5": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What is being asked: valid? legitimate? correct name? typification?",
+      "title": "Specific question"
+    },
+    "V17": {
+      "type": "boolean",
+      "description": "Whether the parent name (genus or species) was validly published simultaneously or earlier",
+      "title": "Whether the parent name (genus or species) was validly publi"
+    },
+    "V18": {
+      "type": "boolean",
+      "description": "Whether the final epithet is definitely associated with the parent name in the protologue (typographic device, abbreviation, marginal placement, etc.)",
+      "title": "Whether the final epithet is definitely associated with the"
+    }
+  },
+  "required": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "V17",
+    "V18"
+  ],
+  "x-eicn-case-id": "subordinate_name",
+  "x-eicn-primary-articles": [
+    "Art. 35"
+  ]
+}

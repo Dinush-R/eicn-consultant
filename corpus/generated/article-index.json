@@ -1,0 +1,486 @@
+[
+  {
+    "id": "Art. 1",
+    "number": 1,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 2",
+    "number": 2,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 3",
+    "number": 3,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 4",
+    "number": 4,
+    "sub_ids": [
+      "Art. 4.1"
+    ]
+  },
+  {
+    "id": "Art. 5",
+    "number": 5,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 6",
+    "number": 6,
+    "sub_ids": [
+      "Art. 6.4",
+      "Art. 6.12",
+      "Art. 6.1",
+      "Art. 6.9",
+      "Art. 6.11"
+    ]
+  },
+  {
+    "id": "Art. 7",
+    "number": 7,
+    "sub_ids": [
+      "Art. 7.1",
+      "Art. 7.4",
+      "Art. 7.6",
+      "Art. 7.5",
+      "Art. 7.9",
+      "Art. 7.10",
+      "Art. 7.11",
+      "Art. 7.3",
+      "Art. 7.7",
+      "Art. 7.2"
+    ]
+  },
+  {
+    "id": "Art. 9",
+    "number": 9,
+    "sub_ids": [
+      "Art. 9.15",
+      "Art. 9.11",
+      "Art. 9.4",
+      "Art. 9.14",
+      "Art. 9.1",
+      "Art. 9.5",
+      "Art. 9.6",
+      "Art. 9.7",
+      "Art. 9.16",
+      "Art. 9.20",
+      "Art. 9.9",
+      "Art. 9.3",
+      "Art. 9.8",
+      "Art. 9.12",
+      "Art. 9.18",
+      "Art. 9.19",
+      "Art. 9.22",
+      "Art. 9.17",
+      "Art. 9.10"
+    ]
+  },
+  {
+    "id": "Art. 10",
+    "number": 10,
+    "sub_ids": [
+      "Art. 10.4",
+      "Art. 10.3",
+      "Art. 10.8",
+      "Art. 10.9",
+      "Art. 10.5",
+      "Art. 10.2",
+      "Art. 10.6"
+    ]
+  },
+  {
+    "id": "Art. 11",
+    "number": 11,
+    "sub_ids": [
+      "Art. 11.7",
+      "Art. 11.6",
+      "Art. 11.5"
+    ]
+  },
+  {
+    "id": "Art. 12",
+    "number": 12,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 13",
+    "number": 13,
+    "sub_ids": [
+      "Art. 13.1"
+    ]
+  },
+  {
+    "id": "Art. 14",
+    "number": 14,
+    "sub_ids": [
+      "Art. 14.4",
+      "Art. 14.12",
+      "Art. 14.10",
+      "Art. 14.9",
+      "Art. 14.14"
+    ]
+  },
+  {
+    "id": "Art. 15",
+    "number": 15,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 16",
+    "number": 16,
+    "sub_ids": [
+      "Art. 16.4",
+      "Art. 16.3"
+    ]
+  },
+  {
+    "id": "Art. 17",
+    "number": 17,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 18",
+    "number": 18,
+    "sub_ids": [
+      "Art. 18.5",
+      "Art. 18.3",
+      "Art. 18.1"
+    ]
+  },
+  {
+    "id": "Art. 19",
+    "number": 19,
+    "sub_ids": [
+      "Art. 19.1",
+      "Art. 19.8",
+      "Art. 19.4",
+      "Art. 19.5"
+    ]
+  },
+  {
+    "id": "Art. 20",
+    "number": 20,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 21",
+    "number": 21,
+    "sub_ids": [
+      "Art. 21.1"
+    ]
+  },
+  {
+    "id": "Art. 22",
+    "number": 22,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 23",
+    "number": 23,
+    "sub_ids": [
+      "Art. 23.7",
+      "Art. 23.8",
+      "Art. 23.1"
+    ]
+  },
+  {
+    "id": "Art. 24",
+    "number": 24,
+    "sub_ids": [
+      "Art. 24.1"
+    ]
+  },
+  {
+    "id": "Art. 25",
+    "number": 25,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 26",
+    "number": 26,
+    "sub_ids": [
+      "Art. 26.2"
+    ]
+  },
+  {
+    "id": "Art. 27",
+    "number": 27,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 28",
+    "number": 28,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 29",
+    "number": 29,
+    "sub_ids": [
+      "Art. 29.3",
+      "Art. 29.2",
+      "Art. 29.1"
+    ]
+  },
+  {
+    "id": "Art. 30",
+    "number": 30,
+    "sub_ids": [
+      "Art. 30.3",
+      "Art. 30.5",
+      "Art. 30.1"
+    ]
+  },
+  {
+    "id": "Art. 31",
+    "number": 31,
+    "sub_ids": [
+      "Art. 31.1"
+    ]
+  },
+  {
+    "id": "Art. 32",
+    "number": 32,
+    "sub_ids": [
+      "Art. 32.2"
+    ]
+  },
+  {
+    "id": "Art. 33",
+    "number": 33,
+    "sub_ids": [
+      "Art. 33.1"
+    ]
+  },
+  {
+    "id": "Art. 34",
+    "number": 34,
+    "sub_ids": [
+      "Art. 34.1"
+    ]
+  },
+  {
+    "id": "Art. 35",
+    "number": 35,
+    "sub_ids": [
+      "Art. 35.1"
+    ]
+  },
+  {
+    "id": "Art. 36",
+    "number": 36,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 37",
+    "number": 37,
+    "sub_ids": [
+      "Art. 37.7",
+      "Art. 37.6",
+      "Art. 37.1"
+    ]
+  },
+  {
+    "id": "Art. 38",
+    "number": 38,
+    "sub_ids": [
+      "Art. 38.8",
+      "Art. 38.14",
+      "Art. 38.5",
+      "Art. 38.7",
+      "Art. 38.6",
+      "Art. 38.10",
+      "Art. 38.9",
+      "Art. 38.11",
+      "Art. 38.13",
+      "Art. 38.12",
+      "Art. 38.15"
+    ]
+  },
+  {
+    "id": "Art. 39",
+    "number": 39,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 40",
+    "number": 40,
+    "sub_ids": [
+      "Art. 40.4",
+      "Art. 40.5",
+      "Art. 40.7"
+    ]
+  },
+  {
+    "id": "Art. 41",
+    "number": 41,
+    "sub_ids": [
+      "Art. 41.3",
+      "Art. 41.4",
+      "Art. 41.6",
+      "Art. 41.5",
+      "Art. 41.8"
+    ]
+  },
+  {
+    "id": "Art. 42",
+    "number": 42,
+    "sub_ids": [
+      "Art. 42.5",
+      "Art. 42.3",
+      "Art. 42.1"
+    ]
+  },
+  {
+    "id": "Art. 43",
+    "number": 43,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 44",
+    "number": 44,
+    "sub_ids": [
+      "Art. 44.1",
+      "Art. 44.2"
+    ]
+  },
+  {
+    "id": "Art. 45",
+    "number": 45,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 46",
+    "number": 46,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 11",
+    "number": 11,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 46",
+    "number": 46,
+    "sub_ids": [
+      "Art. 46.5",
+      "Art. 46.10",
+      "Art. 46.6",
+      "Art. 46.2"
+    ]
+  },
+  {
+    "id": "Art. 47",
+    "number": 47,
+    "sub_ids": [
+      "Art. 47.1"
+    ]
+  },
+  {
+    "id": "Art. 48",
+    "number": 48,
+    "sub_ids": [
+      "Art. 48.1"
+    ]
+  },
+  {
+    "id": "Art. 49",
+    "number": 49,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 50",
+    "number": 50,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 51",
+    "number": 51,
+    "sub_ids": [
+      "Art. 51.1"
+    ]
+  },
+  {
+    "id": "Art. 52",
+    "number": 52,
+    "sub_ids": [
+      "Art. 52.2",
+      "Art. 52.4",
+      "Art. 52.1",
+      "Art. 52.3"
+    ]
+  },
+  {
+    "id": "Art. 53",
+    "number": 53,
+    "sub_ids": [
+      "Art. 53.3",
+      "Art. 53.5",
+      "Art. 53.4"
+    ]
+  },
+  {
+    "id": "Art. 54",
+    "number": 54,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 55",
+    "number": 55,
+    "sub_ids": [
+      "Art. 55.1"
+    ]
+  },
+  {
+    "id": "Art. 56",
+    "number": 56,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 57",
+    "number": 57,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 58",
+    "number": 58,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 59",
+    "number": 59,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 60",
+    "number": 60,
+    "sub_ids": [
+      "Art. 60.4",
+      "Art. 60.1",
+      "Art. 60.9",
+      "Art. 60.10",
+      "Art. 60.8",
+      "Art. 60.2",
+      "Art. 60.13",
+      "Art. 60.15",
+      "Art. 60.14",
+      "Art. 60.11"
+    ]
+  },
+  {
+    "id": "Art. 61",
+    "number": 61,
+    "sub_ids": []
+  },
+  {
+    "id": "Art. 62",
+    "number": 62,
+    "sub_ids": [
+      "Art. 62.2",
+      "Art. 62.4",
+      "Art. 62.1"
+    ]
+  }
+]

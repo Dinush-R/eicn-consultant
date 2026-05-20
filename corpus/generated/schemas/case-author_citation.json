@@ -1,0 +1,97 @@
+{
+  "title": "Author Citation Check",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "A1": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full name including author string and any infraspecific rank.",
+      "title": "Exact name in question"
+    },
+    "A2": {
+      "type": "string",
+      "enum": [
+        "alga",
+        "fungus",
+        "vascular_plant",
+        "bryophyte",
+        "fossil",
+        "hybrid",
+        "cultivated_organism"
+      ],
+      "description": "alga / fungus / vascular plant / bryophyte / fossil / hybrid / cultivated organism",
+      "title": "Taxonomic group"
+    },
+    "A3": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full bibliographic citation AND the actual text/image of the publication where the name first appeared.",
+      "title": "Protologue text"
+    },
+    "A4": {
+      "type": "string",
+      "format": "date",
+      "description": "Day-month-year if available; YYYY-MM-DD format.",
+      "title": "Effective publication date"
+    },
+    "A5": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What is being asked: valid? legitimate? correct name? typification?",
+      "title": "Specific question"
+    },
+    "7.1.1": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The name in question with its current author string",
+      "title": "The name in question with its current author string"
+    },
+    "7.1.2": {
+      "type": "boolean",
+      "description": "Whether a basionym exists (i.e., the name is a new combination, name at new rank, or replacement name)",
+      "title": "Whether a basionym exists (i.e."
+    },
+    "7.1.3": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The protologue of the name — to identify ascription and validating authorship",
+      "title": "The protologue of the name"
+    },
+    "7.1.4": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The author(s) of the validating description or diagnosis — usually the author(s) of the relevant part of the work",
+      "title": "The author(s) of the validating description or diagnosis"
+    },
+    "7.1.5": {
+      "type": "boolean",
+      "description": "Whether anyone else is ascribed the name in the protologue (e.g., \"Smith ex Jones\", \"Smith in Jones\")",
+      "title": "Whether anyone else is ascribed the name in the protologue ("
+    },
+    "7.1.6": {
+      "type": "string",
+      "minLength": 1,
+      "description": "For new combinations / new ranks: the basionym's author string",
+      "title": "For new combinations / new ranks"
+    }
+  },
+  "required": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "7.1.1",
+    "7.1.2",
+    "7.1.3",
+    "7.1.4",
+    "7.1.5",
+    "7.1.6"
+  ],
+  "x-eicn-case-id": "author_citation",
+  "x-eicn-primary-articles": [
+    "Art. 46",
+    "Art. 50"
+  ]
+}
